@@ -3,4 +3,4 @@
 # # Es aquella en la que una acción (instrucción) sigue a la otra en el orden en el que están escritas. Su representación y el diagrama de flujo se muestra en la Figura 5.3. Los Algoritmos 5.1 y 5.2 son ejemplos de algoritmos secuenciales.
 ## 
 Ejercicio: suma de dos numero
-![image](https://github.com/stiven1012/Media-T-cnica/assets/101752284/64cf5460-f7bc-40bb-84f3-d523fd25a95c)
+![image](https://github.com/stiven1012/Media-T-cnica/assets/101752284/2809adfc-52c0-41e2-b8b3-6a42b992fcc2)
